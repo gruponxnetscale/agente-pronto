@@ -107,5 +107,19 @@ cakto-upsell-buttons{display:block}
   <p class="foot">Dúvidas: contato@agenteprontoia.com.br</p>
 </main>
 <script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+<script>
+(function(){
+  var css='button{color:#fff!important;font-family:inherit!important;font-size:16px!important}button:hover{color:#25D366!important}';
+  function fix(){
+    var els=document.querySelectorAll('cakto-upsell-reject'),ok=els.length>0;
+    els.forEach(function(el){
+      if(!el.shadowRoot){ok=false;return}
+      if(!el.shadowRoot.querySelector('style[data-fix]')){var s=document.createElement('style');s.setAttribute('data-fix','1');s.textContent=css;el.shadowRoot.appendChild(s)}
+    });
+    return ok;
+  }
+  var n=0,t=setInterval(function(){if(fix()||++n>100)clearInterval(t)},100);
+})();
+</script>
 </body>
 </html>
