@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agente Pronto</title>
+<meta name="description" content="Template de agente de IA no WhatsApp pronto pra instalar, adaptar pro nicho e vender como serviço mensal.">
+<meta property="og:title" content="Agente Pronto">
+<meta property="og:description" content="Agente de IA no WhatsApp pronto pra vender como serviço mensal.">
+<meta property="og:image" content="https://agenteprontoia.com.br/og-image.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect x='4' y='8' width='34' height='26' rx='10' fill='%237FE0B2'/><rect x='22' y='26' width='38' height='30' rx='11' fill='%2325D366'/><path d='M31 41l6 6 13-13' fill='none' stroke='%230B141A' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<meta name="description" content="Monte um agente de IA no WhatsApp em um fim de semana e venda como serviço mensal pra empresas da sua cidade.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<!-- Utmify: script oficial de UTMs (Integrações > UTMs > Script de UTMs, plataforma "Outra") -->
+<script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
+<!-- Meta Pixel: "Pixel - Agente Pronto" (portfólio Ian Santiago NX Digital). A compra (Purchase) quem manda é a Cakto. -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1460852468882740');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1460852468882740&ev=PageView&noscript=1"/></noscript>
+<style>
+/*
+VOICE: direto, de quem faz; frases curtas, zero promessa de renda.
+IDEA: a tela do celular às 23h47, quando a empresa está fechada e o agente atende.
+PICTURE: um celular com uma conversa de WhatsApp sendo respondida pelo agente.
+COLOUR and TYPE: noite do WhatsApp (#0B141A), balões #005C4B / #202C33, botão verde #25D366; Plus Jakarta Sans.
+LAYOUT: coluna única no celular; acima de 900px, texto e celular lado a lado no topo, depois faixas cheias.
+*/
+:root{color-scheme:dark;--bg:#0B141A;--band:#111B21;--card:#1A252C;--line:#2A3942;--ink:#E9EDEF;--mute:#8696A0;--out:#005C4B;--in:#202C33;--go:#25D366;--go-ink:#05230F}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,88px) max(5vw,18px)}
+.wrap{max-width:1120px;margin:0 auto}
+.alt{background:var(--band)}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance;font-weight:800}
+h1{font-size:clamp(32px,5vw,52px)}
+h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:18px}
+h3{font-size:19px;line-height:1.3}
+p{margin:0 0 14px;max-width:62ch}
+.lead{font-size:clamp(17px,1.6vw,19px);color:#C9D1D6}
+.small{font-size:13px;color:var(--mute)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:16px 26px;border-radius:14px;background:var(--go);color:var(--go-ink);font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 10px 30px -10px rgba(37,211,102,.6);transition:transform .15s}
+.logo{display:flex;align-items:center;gap:10px;margin-bottom:22px;font-size:22px;letter-spacing:-.02em;color:#E9EDEF}.logo b{font-weight:800}
+.cta:hover{transform:translateY(-2px)}
+.cta:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:22px}
+/* hero */
+.hero{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}}
+.kicker{display:inline-block;margin-bottom:16px;padding:6px 12px;border-radius:99px;background:rgba(37,211,102,.12);color:var(--go);font-weight:700;font-size:14px}
+/* phone */
+.phone{width:min(330px,86vw);margin:0 auto;aspect-ratio:9/18.5;border-radius:42px;padding:12px;background:linear-gradient(160deg,#2a3236,#0d1114);box-shadow:0 40px 80px -30px rgba(0,0,0,.8),inset 0 0 0 2px #3b464c}
+.screen{height:100%;border-radius:32px;overflow:hidden;display:flex;flex-direction:column;background:#0B141A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='%23ffffff' fill-opacity='.025'%3E%3Ccircle cx='10' cy='10' r='3'/%3E%3Ccircle cx='40' cy='35' r='2'/%3E%3Cpath d='M30 5h6v6h-6z'/%3E%3C/g%3E%3C/svg%3E")}
+.top{display:flex;align-items:center;gap:10px;padding:14px 14px 12px;background:#1F2C34}
+.av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#4FC3F7,#1565C0);display:grid;place-items:center;font-weight:800;font-size:14px;color:#fff;flex:none}
+.top b{display:block;font-size:14px;line-height:1.2}
+.top span{font-size:11.5px;color:var(--mute)}
+.chat{flex:1;display:flex;flex-direction:column;gap:8px;padding:14px 10px;font-size:13.5px;line-height:1.4}
+.day{align-self:center;background:#182229;color:var(--mute);font-size:11px;padding:4px 10px;border-radius:8px;margin-bottom:4px}
+.msg{max-width:84%;padding:7px 10px 18px;border-radius:10px;position:relative;opacity:0;transform:translateY(8px);animation:pop .4s ease forwards}
+.msg time{position:absolute;right:8px;bottom:3px;font-size:10.5px;color:rgba(233,237,239,.6)}
+.in{align-self:flex-start;background:var(--in);border-top-left-radius:2px}
+.out{align-self:flex-end;background:var(--out);border-top-right-radius:2px}
+.msg i{display:block;font-style:normal;font-weight:700;font-size:12px;color:#7FE0B2;margin-bottom:2px}
+.msg:nth-child(2){animation-delay:.3s}.msg:nth-child(3){animation-delay:1.2s}.msg:nth-child(4){animation-delay:2.4s}.msg:nth-child(5){animation-delay:3.4s}.msg:nth-child(6){animation-delay:4.4s}
+@keyframes pop{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.msg{animation:none;opacity:1;transform:none}.cta{transition:none}}
+.caption{text-align:center;margin-top:14px}
+/* grids */
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card p{margin:8px 0 0;color:#C9D1D6;font-size:15.5px}
+.num{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:rgba(37,211,102,.14);color:var(--go);font-weight:800;margin-bottom:12px}
+.list{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.list li{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;font-size:17px}
+.list li::before{content:"";width:22px;height:22px;margin-top:3px;border-radius:50%;background:var(--go) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%2305230F' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:22px}
+.no li::before{background:#3a2328 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 7l10 10M17 7L7 17' fill='none' stroke='%23F28B82' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
+/* price */
+.price{max-width:560px;margin:0 auto;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(26px,5vw,44px)}
+.price .big{font-size:clamp(46px,8vw,64px);font-weight:800;line-height:1;margin:14px 0 4px;white-space:nowrap}
+.price .big small{font-size:22px;font-weight:700;color:var(--mute);margin-right:6px}
+.guar{display:flex;gap:12px;align-items:center;text-align:left;margin-top:22px;padding:14px 16px;border-radius:14px;background:rgba(37,211,102,.08);font-size:15px}
+.guar svg{flex:none}
+/* faq */
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;list-style:none;padding:16px 36px 16px 0;font-weight:700;font-size:17px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:24px;color:var(--go)}
+details[open] summary::after{content:"–"}
+details p{color:#C9D1D6;padding-bottom:10px}
+footer{padding:36px max(5vw,18px) 110px;text-align:center;color:var(--mute);font-size:13px}
+footer p{margin:6px auto;max-width:70ch}
+/* barra fixa no celular */
+.sticky{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(11,20,26,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);display:flex;gap:12px;align-items:center;justify-content:space-between;transform:translateY(110%);transition:transform .25s}
+.sticky.show{transform:none}
+.sticky .cta{min-height:48px;padding:12px 18px;font-size:15.5px;flex:1;max-width:320px}
+.sticky span{font-weight:800;white-space:nowrap}
+@media(min-width:900px){.sticky{display:none}footer{padding-bottom:40px}}
+</style>
+</head>
+<body>
+
+<header class="band">
+  <div class="wrap hero">
+    <div>
+      <div class="logo"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="8" width="34" height="26" rx="10" fill="#7FE0B2"/><rect x="22" y="26" width="38" height="30" rx="11" fill="#25D366"/><path d="M31 41l6 6 13-13" fill="none" stroke="#0B141A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>agente<b>pronto</b></span></div>
+      <h1>Monte um agente de IA no WhatsApp em um fim de semana e venda como serviço mensal pra empresas da sua cidade</h1>
+      <p class="lead" style="margin-top:18px">O template pronto que a gente usa na NX Digital, com o passo a passo pra instalar, adaptar pro nicho e cobrar todo mês.</p>
+      <div class="cta-row">
+        <a class="cta" href="#comprar">Quero o Agente Pronto por R$ 67</a>
+        <span class="small">Acesso imediato · 7 dias de garantia</span>
+      </div>
+    </div>
+    <figure style="margin:0">
+      <div class="phone" role="img" aria-label="Conversa de WhatsApp às 23h47 em que o assistente virtual de uma clínica responde uma paciente">
+        <div class="screen">
+          <div class="top"><div class="av">CS</div><div><b>Clínica Sorriso Centro</b><span>online</span></div></div>
+          <div class="chat">
+            <div class="day">HOJE</div>
+            <div class="msg in">boa noite, vcs fazem clareamento? queria marcar essa semana<time>23:47</time></div>
+            <div class="msg out"><i>Júlia, assistente virtual:</i>Boa noite! Fazemos sim, e a avaliação antes do clareamento é gratuita.<time>23:47</time></div>
+            <div class="msg out">Pra equipe já separar um horário pra você, prefere manhã ou tarde?<time>23:47</time></div>
+            <div class="msg in">tarde, depois das 14h<time>23:48</time></div>
+            <div class="msg out">Anotado. Amanhã cedo a equipe te chama aqui com os horários da tarde.<time>23:48</time></div>
+          </div>
+        </div>
+      </div>
+      <figcaption class="small caption">Ilustração com uma clínica fictícia.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>Toda empresa da sua cidade tem esse problema</h2>
+    <p class="lead">Clínica, loja, imobiliária e oficina perdem cliente todo dia porque ninguém responde o WhatsApp à noite, no fim de semana ou na hora do almoço. Quem manda mensagem e não recebe resposta procura o concorrente.</p>
+    <p class="lead">O dono sabe disso e paga por quem resolver. Com o Agente Pronto, quem resolve é você.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>O que você recebe</h2>
+    <ul class="list">
+      <li>6 aulas curtas, do zero ao agente respondendo no WhatsApp</li>
+      <li>Template do n8n pronto pra importar, tirado de agentes que rodam em empresas de verdade</li>
+      <li>Prompt base pra adaptar o agente a qualquer negócio</li>
+      <li>Checklist de entrega com o roteiro de 15 testes</li>
+      <li>Calculadora de preço pra montar implantação e mensalidade sem vender no prejuízo</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <div class="grid">
+      <div class="card"><span class="num">1</span><h3>Instala</h3><p>Sobe o n8n e conecta um WhatsApp de teste, seguindo a aula com a tela gravada.</p></div>
+      <div class="card"><span class="num">2</span><h3>Adapta</h3><p>Importa o template e troca o prompt pro nicho do cliente. Leva minutos.</p></div>
+      <div class="card"><span class="num">3</span><h3>Vende</h3><p>Mostra o agente respondendo no celular do dono e cobra a implantação mais a mensalidade.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Quem ensina</h2>
+    <p class="lead">Ian Santiago e Mateus Bitencourt, sócios da NX Digital, empresa de atendimento com IA no WhatsApp e parceira oficial da Meta. As aulas mostram o mesmo processo que a NX usa pra implantar agentes nos clientes dela.</p>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>Pra quem é</h2>
+    <div class="two">
+      <div class="card"><h3>É pra você se</h3>
+        <ul class="list"><li>Quer aprender uma habilidade que empresa paga todo mês</li><li>Não sabe programar e quer seguir um passo a passo</li><li>Já trabalha com social media, tráfego ou atende empresas</li></ul></div>
+      <div class="card"><h3>Não é pra você se</h3>
+        <ul class="list no"><li>Procura dinheiro sem trabalho</li><li>Não quer instalar, testar e oferecer pra empresas</li><li>Espera resultado sem conversar com nenhum cliente</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="comprar">
+  <div class="wrap">
+    <div class="price">
+      <h2 style="margin-bottom:6px">Agente Pronto</h2>
+      <p class="small" style="margin:0 auto">Aulas, template, prompt base, checklist e calculadora</p>
+      <div class="big"><small>R$</small>67</div>
+      <p class="small" style="margin:0 auto 18px">à vista no Pix ou parcelado no cartão</p>
+      <a class="cta" href="#comprar" style="width:100%">Quero o Agente Pronto</a>
+      <div class="guar">
+        <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z" fill="#25D366" fill-opacity=".18" stroke="#25D366" stroke-width="1.6"/><path d="M8.5 12.2l2.4 2.4 4.6-5" fill="none" stroke="#25D366" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span><b>7 dias de garantia.</b> Se não for pra você, é só pedir o reembolso dentro do prazo e devolvemos 100%.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap" style="max-width:780px">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Preciso saber programar?</summary><p>Não. Tudo é importar, colar e configurar, com a tela gravada em cada passo.</p></details>
+    <details><summary>Quanto custa pra deixar o agente rodando?</summary><p>Você precisa de uma VPS (servidor) e da API da OpenAI. Uma VPS pequena atende vários clientes ao mesmo tempo. A aula 2 mostra as opções e a calculadora já coloca esses custos no seu preço.</p></details>
+    <details><summary>O WhatsApp do cliente pode ser bloqueado?</summary><p>Na API não oficial, que é a usada nas aulas pra começar, existe esse risco. A aula 3 explica como reduzir o risco e quando migrar o cliente pra API oficial do WhatsApp.</p></details>
+    <details><summary>Funciona pra qualquer tipo de empresa?</summary><p>Funciona pra qualquer negócio que atende pelo WhatsApp. O prompt base é adaptável, e as aulas mostram como fazer isso pra cada nicho.</p></details>
+    <details><summary>Por quanto tempo tenho acesso?</summary><p>Você tem 1 ano de acesso às aulas e aos materiais.</p></details>
+    <details><summary>Como recebo o acesso?</summary><p>Logo depois da confirmação do pagamento, você recebe por e-mail o acesso à área de membros.</p></details>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap" style="text-align:center">
+    <h2>Seu primeiro agente pode estar rodando no fim de semana</h2>
+    <div class="cta-row" style="justify-content:center"><a class="cta" href="#comprar">Quero o Agente Pronto por R$ 67</a></div>
+  </div>
+</section>
+
+<footer>
+  <p>Agente Pronto · Ian Santiago</p>
+  <p>Os resultados dependem do seu trabalho, da sua região e dos clientes que você atender. Não prometemos renda nem número de clientes.</p>
+  <p>As conversas mostradas nesta página são ilustrações com empresas fictícias.</p>
+</footer>
+
+<div class="sticky" id="sticky"><span>R$ 67</span><a class="cta" href="#comprar">Quero o Agente Pronto</a></div>
+
+<script>
+{
+  // Link do checkout da Cakto (Agente Pronto, Oferta Principal R$ 67).
+  const CHECKOUT = "https://pay.cakto.com.br/qqr9fqp_1392112";
+  // InitiateCheckout no clique de qualquer botão de compra.
+  document.querySelectorAll("a.cta").forEach(a => a.addEventListener("click", () => {
+    if (window.fbq) fbq("track", "InitiateCheckout", { value: 67, currency: "BRL", content_name: "Agente Pronto" });
+  }));
+  // Repassa as UTMs da URL da página pro checkout, sem sobrescrever o que já estiver no link.
+  const go = () => {
+    if (!CHECKOUT) return;
+    const url = new URL(CHECKOUT);
+    new URLSearchParams(location.search).forEach((v, k) => { if (!url.searchParams.has(k)) url.searchParams.set(k, v); });
+    document.querySelectorAll("a.cta").forEach(a => { a.href = url.toString(); });
+  };
+  go();
+  const bar = document.getElementById("sticky");
+  const hero = document.querySelector("header");
+  const io = new IntersectionObserver(([e]) => bar.classList.toggle("show", !e.isIntersecting));
+  io.observe(hero);
+}
+</script>
+</body>
+</html>
