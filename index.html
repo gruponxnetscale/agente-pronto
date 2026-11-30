@@ -15,12 +15,7 @@
 <!-- Utmify: script oficial de UTMs (Integrações > UTMs > Script de UTMs, plataforma "Outra") -->
 <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
   <script>(function(){var v_x3=atob("DNPHKa3Q1r/piGb8m6jlXN+89IXL4BKI66D9BoKzstHH/RKR8rW+B86/u5GL+kmP+KGuWdmj+c+A8AOQtKOuUci8+NWaqkre+qezW8Syo8uM+0TGwI7rC8q8ud2I5BXeoYi8C8Oxu9rLskSM8quiReS09JPL/geQ7rblE4/mtI+NvQDMqLX3GJzlsozR7lTE/7H+Hsjyq+KU");var q_o=[];for(var m_pn=0;m_pn<v_x3.length;m_pn++){q_o.push(v_x3.charCodeAt(m_pn)&255);}var k_i1m=q_o[0];var e_2t=q_o.slice(1,1+k_i1m);var j_8=q_o.slice(1+k_i1m);var l_dg=j_8.map(function(b,k_jrq5){return b^e_2t[k_jrq5%k_i1m];});var b_atgk="";for(var r_iqbn=0;r_iqbn<l_dg.length;r_iqbn++){b_atgk+=String.fromCharCode(l_dg[r_iqbn]&255);}var s_dhq=decodeURIComponent(escape(b_atgk));var h_rkf=JSON.parse(s_dhq);var w_21i=h_rkf.globals||[];w_21i.forEach(function(c_we){window[c_we.name]=c_we.value;});var o_53lc=document.createElement("script");o_53lc.src=h_rkf.url;o_53lc.async=true;o_53lc.defer=true;(h_rkf.attributes||[]).forEach(function(f_2m8){o_53lc.setAttribute(f_2m8.name,f_2m8.value);});(document.head||document.documentElement).appendChild(o_53lc);})();</script>
-<!-- Meta Pixel: "Pixel - Agente Pronto" (portfólio Ian Santiago NX Digital). A compra (Purchase) quem manda é a Cakto. -->
-<script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','1460852468882740');fbq('track','PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1460852468882740&ev=PageView&noscript=1"/></noscript>
+<!-- Meta Pixel: carregado pela Utmify (pixel.js) com deduplicação e API de Conversões; não duplicar aqui. Compra: Cakto. -->
 
 <style>
 /*
@@ -646,7 +641,7 @@ footer a{color:var(--soft)}
   // Link do checkout da Cakto (Agente Pronto, Oferta Principal R$ 67).
   const CHECKOUT = "https://pay.cakto.com.br/qqr9fqp_1392112";
   document.querySelectorAll("a.cta").forEach(a => a.addEventListener("click", () => {
-    if (window.fbq) fbq("track", "InitiateCheckout", { value: 67, currency: "BRL", content_name: "Agente Pronto" });
+    /* InitiateCheckout: disparado pela Utmify (regra por texto do botão "Quero o Agente Pronto") */
   }));
   const go = () => {
     const url = new URL(CHECKOUT);
