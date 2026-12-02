@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Entrar · Agente Pronto</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="login">
+<header class="tb"><div class="tb-in"><a class="logo" href="index.html"><img src="assets/icone.svg" alt="" width="30" height="30"><b>Agente <em>Pronto</em></b></a><nav class="tb-r"></nav></div></header>
+<main class="lg">
+<div class="badge"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10.5" width="16" height="10" rx="3"/><path d="M8 10.5V8a4 4 0 018 0v2.5"/></svg><span>ÁREA DO ALUNO</span></div>
+<h1 class="lg-t">Entrar no <em class="box">Agente Pronto</em></h1>
+<p class="lg-s" id="lg-sub">Use o e-mail e a senha da sua conta. Se é a primeira vez, toque em "Primeiro acesso".</p>
+
+<form class="lg-f" id="f-login" novalidate>
+<label for="l-email">E-mail da compra</label>
+<input id="l-email" type="email" inputmode="email" autocomplete="username" placeholder="voce@email.com" required>
+<label for="l-pass">Senha</label>
+<input id="l-pass" type="password" autocomplete="current-password" placeholder="Sua senha" required>
+<button class="cta" type="submit" id="b-login">Entrar</button>
+<button class="lg-link" type="button" id="b-first">Primeiro acesso</button>
+<button class="lg-link" type="button" id="b-forgot">Esqueci minha senha</button>
+</form>
+
+<form class="lg-f" id="f-email" novalidate hidden>
+<label for="email">E-mail usado na compra</label>
+<input id="email" type="email" inputmode="email" autocomplete="email" placeholder="voce@email.com" required>
+<button class="cta" type="submit" id="b-email">Enviar código</button>
+<button class="lg-link" type="button" data-volta>Voltar para o login</button>
+</form>
+
+<form class="lg-f" id="f-code" novalidate hidden>
+<label for="code">Código enviado para <b id="lg-to"></b></label>
+<input id="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="000000" required>
+<button class="cta" type="submit" id="b-code">Confirmar código</button>
+<button class="lg-link" type="button" id="b-resend" disabled>Reenviar código</button>
+<button class="lg-link" type="button" data-volta>Voltar para o login</button>
+</form>
+
+<form class="lg-f" id="f-pass" novalidate hidden>
+<label for="n-pass">Crie sua senha (mínimo 8 caracteres)</label>
+<input id="n-pass" type="password" autocomplete="new-password" minlength="8" placeholder="Nova senha" required>
+<label for="n-pass2">Repita a senha</label>
+<input id="n-pass2" type="password" autocomplete="new-password" minlength="8" placeholder="Repita a senha" required>
+<button class="cta" type="submit" id="b-pass">Salvar senha e entrar</button>
+</form>
+
+<p class="lg-msg" id="lg-msg" role="alert"></p>
+<p class="lg-help">Não recebeu o código? Olhe a caixa de spam. Se ainda assim não chegar, chame no Instagram <b class="js-sup">@agenteprontoia</b>.</p>
+</main>
+<footer class="ft"><div>© 2026 NX Digital · Agente Pronto</div></footer>
+<script src="assets/supabase.min.js"></script>
+<script src="assets/config.js"></script>
+<script src="assets/login.js"></script>
+</body>
+</html>
