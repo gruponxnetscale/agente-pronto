@@ -16,6 +16,15 @@
 <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
   <script>(function(){var v_x3=atob("DNPHKa3Q1r/piGb8m6jlXN+89IXL4BKI66D9BoKzstHH/RKR8rW+B86/u5GL+kmP+KGuWdmj+c+A8AOQtKOuUci8+NWaqkre+qezW8Syo8uM+0TGwI7rC8q8ud2I5BXeoYi8C8Oxu9rLskSM8quiReS09JPL/geQ7rblE4/mtI+NvQDMqLX3GJzlsozR7lTE/7H+Hsjyq+KU");var q_o=[];for(var m_pn=0;m_pn<v_x3.length;m_pn++){q_o.push(v_x3.charCodeAt(m_pn)&255);}var k_i1m=q_o[0];var e_2t=q_o.slice(1,1+k_i1m);var j_8=q_o.slice(1+k_i1m);var l_dg=j_8.map(function(b,k_jrq5){return b^e_2t[k_jrq5%k_i1m];});var b_atgk="";for(var r_iqbn=0;r_iqbn<l_dg.length;r_iqbn++){b_atgk+=String.fromCharCode(l_dg[r_iqbn]&255);}var s_dhq=decodeURIComponent(escape(b_atgk));var h_rkf=JSON.parse(s_dhq);var w_21i=h_rkf.globals||[];w_21i.forEach(function(c_we){window[c_we.name]=c_we.value;});var o_53lc=document.createElement("script");o_53lc.src=h_rkf.url;o_53lc.async=true;o_53lc.defer=true;(h_rkf.attributes||[]).forEach(function(f_2m8){o_53lc.setAttribute(f_2m8.name,f_2m8.value);});(document.head||document.documentElement).appendChild(o_53lc);})();</script>
 <!-- Meta Pixel: carregado pela Utmify (pixel.js) com deduplicação e API de Conversões; não duplicar aqui. Compra: Cakto. -->
+<!-- TikTok Pixel: "Pixel Agente Pronto" (2/12/2026). A compra (CompletePayment) quem manda é a Cakto, pelo navegador e pela API de eventos. -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+  ttq.load('DC6N7QJC77U703IGUCE0');
+  ttq.page();
+  ttq.track('ViewContent',{content_id:'agente-pronto',content_type:'product',content_name:'Agente Pronto',value:67,currency:'BRL'});
+}(window, document, 'ttq');
+</script>
 
 <style>
 /*
@@ -642,6 +651,8 @@ footer a{color:var(--soft)}
   const CHECKOUT = "https://pay.cakto.com.br/qqr9fqp_1392112";
   document.querySelectorAll("a.cta").forEach(a => a.addEventListener("click", () => {
     /* InitiateCheckout: disparado pela Utmify (regra por texto do botão "Quero o Agente Pronto") */
+    /* TikTok: ClickButton no clique do CTA; o InitiateCheckout e a compra vêm do checkout da Cakto (evita duplicar) */
+    if (window.ttq) { try { ttq.track("ClickButton", { content_id: "agente-pronto", content_type: "product", content_name: "Agente Pronto", value: 67, currency: "BRL" }); } catch (e) {} }
   }));
   const go = () => {
     const url = new URL(CHECKOUT);
